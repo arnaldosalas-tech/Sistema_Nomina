@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{42091A7D-52F0-4A30-B8E6-D8367ED26982}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>SistemaNomina</RootNamespace>
+    <AssemblyName>SistemaNomina</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Catalagos %28CRUD%29\FrmConceptos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmConceptos.Designer.cs">
+      <DependentUpon>FrmConceptos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmDepartamentos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmDepartamentos.Designer.cs">
+      <DependentUpon>FrmDepartamentos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmEmpleados.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmEmpleados.Designer.cs">
+      <DependentUpon>FrmEmpleados.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmMain.Designer.cs">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmPuestos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmPuestos.Designer.cs">
+      <DependentUpon>FrmPuestos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmReporteSemanal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmReporteSemanal.Designer.cs">
+      <DependentUpon>FrmReporteSemanal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmTurnos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Catalagos %28CRUD%29\FrmTurnos.Designer.cs">
+      <DependentUpon>FrmTurnos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Consultas-Reportes\FrmConsultas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consultas-Reportes\FrmConsultas.Designer.cs">
+      <DependentUpon>FrmConsultas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Empleado.cs" />
+    <Compile Include="Parámetros del sistema\FrmParametros.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Parámetros del sistema\FrmParametros.Designer.cs">
+      <DependentUpon>FrmParametros.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Proceso de nómina\FrmNominaDetalle.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Proceso de nómina\FrmNominaDetalle.Designer.cs">
+      <DependentUpon>FrmNominaDetalle.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Proceso de nómina\FrmNominaProceso.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Proceso de nómina\FrmNominaProceso.Designer.cs">
+      <DependentUpon>FrmNominaProceso.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Consultas-Reportes\FrmReportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Consultas-Reportes\FrmReportes.Designer.cs">
+      <DependentUpon>FrmReportes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movimientos\FrmAsistencias.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Movimientos\FrmAsistencias.Designer.cs">
+      <DependentUpon>FrmAsistencias.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movimientos\FrmNovedades.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Movimientos\FrmNovedades.Designer.cs">
+      <DependentUpon>FrmNovedades.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Movimientos\FrmPrestamos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Movimientos\FrmPrestamos.Designer.cs">
+      <DependentUpon>FrmPrestamos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Services\CalculadoraNomina.cs" />
+    <Compile Include="UcCrud.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UcCrud.Designer.cs">
+      <DependentUpon>UcCrud.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Catalagos %28CRUD%29\FrmEmpleados.resx">
+      <DependentUpon>FrmEmpleados.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalagos %28CRUD%29\FrmMain.resx">
+      <DependentUpon>FrmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Catalagos %28CRUD%29\FrmReporteSemanal.resx">
+      <DependentUpon>FrmReporteSemanal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UcCrud.resx">
+      <DependentUpon>UcCrud.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image 13 sept 2025, 15_35_38.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image 13 sept 2025, 15_36_17.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ChatGPT Image 13 sept 2025, 15_40_23.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_save_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_export_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_delete_distinct_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_cancel_24.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
